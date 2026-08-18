@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO 位：正式上线时替换真实描述与关键词 -->
+  <meta name="description" content="星轨视觉工作室官网（占位示例）— 视频剪辑 / UI设计 / 二次元品牌视觉">
+  <meta name="keywords" content="视频剪辑,UI设计,品牌视觉,星轨视觉">
+  <title>星轨视觉工作室｜数字创意与视觉设计（占位示例）</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════ 细顶条：电话/邮箱 + 语言切换位 + 后台入口位 ═══════ -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-contact">
+        <span id="tbPhone">📞 400-888-6666</span>
+        <span id="tbEmail">✉ hello@starry-orbit.cn</span>
+      </div>
+      <div class="topbar-utils">
+        <span class="ghost-slot" title="占位：语言切换功能后续接入">中文 / EN</span>
+        <a href="#" class="ghost-slot" title="占位：后台管理入口后续接入">后台入口</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════ 主导航 ═══════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-cn" id="logoCn">星轨视觉工作室</span>
+        <span class="logo-en" id="logoEn">STARRY ORBIT STUDIO</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul id="navLinks"><!-- JS 渲染 --></ul>
+        <a href="#contact" class="btn btn-primary nav-cta">预约洽谈</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><!-- JS 渲染 --></div>
+  </header>
+
+  <main>
+    <!-- ═══════ ① Hero 首屏：左60% 文案 / 右40% 2×2拼贴 / 底部藏蓝渐变收边 ═══════ -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-title" id="heroTitle"><!-- JS --></h1>
+          <p class="hero-lead" id="heroLead"><!-- JS --></p>
+          <div class="hero-actions" id="heroActions"><!-- JS --></div>
+        </div>
+        <div class="hero-collage" id="heroCollage" aria-hidden="true">
+          <div class="ph-block ph-a"><span>占位图<br>作品 800×800</span></div>
+          <div class="ph-block ph-b"><span>占位图<br>团队 800×800</span></div>
+          <div class="ph-block ph-c"><span>占位图<br>办公 800×800</span></div>
+          <div class="ph-block ph-d"><span>占位图<br>场景 800×800</span></div>
+        </div>
+      </div>
+      <div class="hero-gradband" aria-hidden="true"></div>
+    </section>
+
+    <!-- ═══════ ② 关于我们：简介 + 关键数字 + 荣誉时间线 ═══════ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">ABOUT US</span>
+          <h2>关于我们</h2>
+          <p class="sec-desc" id="aboutIntro"><!-- JS --></p>
+        </div>
+        <div class="stats reveal" id="statsGrid"><!-- JS --></div>
+        <div class="timeline reveal" id="milestonesRow"><!-- JS --></div>
+      </div>
+    </section>
+
+    <!-- ═══════ ③ 业务服务：横向长卡列表 ═══════ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">SERVICES</span>
+          <h2>业务服务</h2>
+          <p class="sec-desc">三条业务线，覆盖从视频后期到品牌视觉的完整交付链路。</p>
+        </div>
+        <div class="services-list" id="servicesList"><!-- JS --></div>
+      </div>
+    </section>
+
+    <!-- ═══════ ④ 核心优势：数据点 + 认证资质墙 ═══════ -->
+    <section class="section strengths" id="strengths">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">WHY US</span>
+          <h2>核心优势</h2>
+        </div>
+        <div class="strengths-grid">
+          <div class="data-points reveal" id="dataPoints"><!-- JS --></div>
+          <div class="certs reveal">
+            <h3 class="sub-title">资质与认证</h3>
+            <div class="certs-grid" id="certsGrid"><!-- JS --></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════ ⑤ 成功案例：下划线Tab筛选 + 卡片 ═══════ -->
+    <section class="section cases" id="cases">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">CASES</span>
+          <h2>成功案例</h2>
+        </div>
+        <div class="tabs reveal" id="casesTabs" role="tablist"><!-- JS --></div>
+        <div class="cases-grid reveal" id="casesGrid"><!-- JS --></div>
+      </div>
+    </section>
+
+    <!-- ═══════ ⑥ 团队 / 资质：人员与证书混排 ═══════ -->
+    <section class="section team" id="team">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">TEAM</span>
+          <h2>团队与资质</h2>
+        </div>
+        <div class="team-grid reveal" id="teamGrid"><!-- JS --></div>
+      </div>
+    </section>
+
+    <!-- ═══════ ⑦ 新闻动态：杂志式图文列表 ═══════ -->
+    <section class="section news" id="news">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">NEWS</span>
+          <h2>新闻动态</h2>
+        </div>
+        <div class="news-featured reveal" id="newsFeatured"><!-- JS --></div>
+        <div class="news-list reveal" id="newsList"><!-- JS --></div>
+      </div>
+    </section>
+
+    <!-- ═══════ ⑧ 合作伙伴：灰度 Logo 墙 ═══════ -->
+    <section class="section partners" id="partners">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">PARTNERS</span>
+          <h2>合作伙伴</h2>
+        </div>
+        <div class="partners-grid reveal" id="partnersGrid"><!-- JS --></div>
+      </div>
+    </section>
+
+    <!-- ═══════ ⑨ 联系：640px窄栏表单 + 联系信息环绕 + 地图置底 ═══════ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">CONTACT</span>
+          <h2>联系我们</h2>
+        </div>
+        <div class="contact-info reveal" id="contactInfo"><!-- JS --></div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-grid">
+            <label>您的称呼<input type="text" id="fName" placeholder="怎么称呼您" required></label>
+            <label>联系电话<input type="tel" id="fPhone" placeholder="方便联系的号码" required></label>
+          </div>
+          <label>咨询需求
+            <select id="fTopic"><!-- JS 渲染选项 --></select>
+          </label>
+          <label>留言内容
+            <textarea id="fMsg" rows="4" placeholder="简单描述您的项目需求…"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary form-submit">提交咨询（占位·未接后端）</button>
+        </form>
+        <div class="map-ph reveal" id="mapPh">
+          <span>地图占位 · 后续接入高德 / 百度地图 API</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════ Footer：藏蓝反白 4列链接 + 底条 ═══════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols" id="footerCols"><!-- JS --></div>
+      <div class="footer-cert">
+        <span class="footer-cert-box">认证徽标位<br><small>（资质认证图片占位）</small></span>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footerYear">2026</span> 星轨视觉工作室</span>
+        <span>京ICP备XXXXXXXX号（备案占位）</span>
+        <a href="#">隐私政策</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════ 占位数据标识徽章 ═══════ -->
+  <div class="draft-badge" title="本页为设计练习原型，全部文案与图片均为占位示例数据">
+    DESIGN DRAFT · 占位示例数据
+  </div>
+
+  <!-- ═══════ 表单提交提示 ═══════ -->
+  <div class="toast" id="formToast" role="status"></div>
+
+  <!-- ═══════ 实时调参面板（调试用，正式上线可整体删除） ═══════ -->
+  <button class="tuning-toggle" id="tuningToggle" aria-label="打开调参面板">⚙</button>
+  <aside class="tuning-panel" id="tuningPanel" aria-label="实时调参面板">
+    <div class="tp-head">
+      <div>
+        <div class="tp-title">方案C · 引力座标</div>
+        <div class="tp-sub">实时调参 · 拖满意后点导出</div>
+      </div>
+      <button class="tp-close" id="tuningClose" aria-label="收起面板">✕</button>
+    </div>
+    <div class="tp-body">
+      <label class="tp-row">主色明暗
+        <input type="range" id="tunPrimary" min="-30" max="20" step="1" value="0">
+        <span class="tp-val" id="vPrimary">0</span>
+      </label>
+      <label class="tp-row">强调色明暗
+        <input type="range" id="tunAccent" min="-25" max="25" step="1" value="0">
+        <span class="tp-val" id="vAccent">0</span>
+      </label>
+      <label class="tp-row">圆角大小
+        <input type="range" id="tunRadius" min="0" max="20" step="1" value="12">
+        <span class="tp-val" id="vRadius">12px</span>
+      </label>
+      <label class="tp-row">内容宽度
+        <input type="range" id="tunWidth" min="960" max="1400" step="20" value="1200">
+        <span class="tp-val" id="vWidth">1200px</span>
+      </label>
+      <label class="tp-row">字号缩放
+        <input type="range" id="tunFont" min="0.9" max="1.15" step="0.01" value="1">
+        <span class="tp-val" id="vFont">1.00</span>
+      </label>
+      <label class="tp-row">区块间距
+        <input type="range" id="tunPad" min="64" max="160" step="8" value="96">
+        <span class="tp-val" id="vPad">96px</span>
+      </label>
+      <label class="tp-row">阴影强度
+        <input type="range" id="tunShadow" min="0" max="1.5" step="0.1" value="1">
+        <span class="tp-val" id="vShadow">1.0</span>
+      </label>
+      <label class="tp-row">品牌渐变角度
+        <input type="range" id="tunAngle" min="0" max="360" step="5" value="135">
+        <span class="tp-val" id="vAngle">135°</span>
+      </label>
+    </div>
+    <div class="tp-foot">
+      <button class="btn btn-ghost tp-btn" id="tunReset">重置默认</button>
+      <button class="btn btn-primary tp-btn" id="tunExport">导出参数</button>
+    </div>
+  </aside>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tuning.js"></script>
+</body>
+</html>
